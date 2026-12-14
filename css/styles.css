@@ -1,0 +1,1203 @@
+/* ==================================================
+   PORTFOLIO - JULIEN MASEMBE KAKULE
+   Direction artistique : Digital Emerald
+   Approche : Mobile First
+   ================================================== */
+
+
+/* ==================== 1. STYLE GENERAL ==================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #101820;
+    color: #F4F7F6;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #00C896;
+    text-decoration: none;
+}
+
+button {
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+p {
+    color: #AAB8C2;
+}
+
+h1,
+h2,
+h3 {
+    color: #F4F7F6;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 60px 0;
+    border-bottom: 1px solid #34434D;
+}
+
+
+/* ==================== 2. NAVIGATION ==================== */
+
+header {
+    background-color: #101820;
+    border-bottom: 1px solid #34434D;
+}
+
+nav {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    color: #00C896;
+}
+
+#btn-menu {
+    background-color: #1E2933;
+    color: #F4F7F6;
+    border: 1px solid #34434D;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+.navigation {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.navigation a {
+    display: block;
+    color: #F4F7F6;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.navigation a:hover {
+    color: #00C896;
+    background-color: #1E2933;
+}
+
+.navigation.fermee {
+    display: none;
+}
+
+.langues {
+    display: flex;
+    gap: 8px;
+}
+
+.langues button {
+    background-color: #1E2933;
+    color: #F4F7F6;
+    border: 1px solid #34434D;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.langues button:hover {
+    background-color: #00C896;
+    color: #101820;
+}
+
+.langues button.active {
+    background-color: #D4FF3F;
+    color: #101820;
+}
+
+
+/* ==================== 3. BOUTONS ==================== */
+
+.bouton {
+    display: inline-block;
+    background-color: #D4FF3F;
+    color: #101820;
+    font-weight: bold;
+    text-align: center;
+    padding: 14px 22px;
+    border-radius: 8px;
+    border: 1px solid #D4FF3F;
+}
+
+.bouton:hover {
+    background-color: #00C896;
+    border-color: #00C896;
+}
+
+.bouton-secondaire {
+    display: inline-block;
+    background-color: transparent;
+    color: #F4F7F6;
+    border: 1px solid #00C896;
+    padding: 14px 22px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.bouton-secondaire:hover {
+    background-color: #00C896;
+    color: #101820;
+}
+
+
+/* ==================== 4. ACCUEIL ==================== */
+
+#accueil {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 35px;
+}
+
+
+/* Carte personnelle */
+
+.carte-profil {
+    background-color: #1E2933;
+    border: 1px solid #34434D;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    min-width: 0;
+}
+
+.photo-profil {
+    background-color: #101820;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.photo-profil img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+#texte-photo {
+    display: none;
+}
+
+.nom-profil {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F4F7F6;
+    margin-bottom: 5px;
+}
+
+#statut-profil {
+    color: #00C896;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* Informations personnelles */
+
+.informations-profil {
+    border-top: 1px solid #34434D;
+    border-bottom: 1px solid #34434D;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.informations-profil p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.informations-profil a {
+    color: #F4F7F6;
+    overflow-wrap: break-word;
+    min-width: 0;
+}
+
+.informations-profil a:hover {
+    color: #00C896;
+}
+
+
+/* Icônes des coordonnées */
+
+.icone {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.informations-profil .icone {
+    background-color: #F4F7F6;
+    padding: 4px;
+    border-radius: 5px;
+}
+
+
+/* Réseaux professionnels */
+
+.reseaux-sociaux {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.reseau {
+    background-color: #F4F7F6;
+    border: 1px solid #F4F7F6;
+    border-radius: 10px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reseau .icone {
+    width: 27px;
+    height: 27px;
+}
+
+.reseau:hover {
+    background-color: #00C896;
+    border-color: #00C896;
+}
+
+#reseau-courriel {
+    display: none;
+}
+
+.carte-profil .bouton {
+    width: 100%;
+}
+
+
+/* Présentation principale */
+
+.accueil-texte {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.edition {
+    color: #00C896;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+#salutation {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.accueil-texte h1 {
+    font-size: 44px;
+    font-weight: bold;
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.accent {
+    color: #00C896;
+}
+
+#titre-professionnel {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+#accroche {
+    color: #D4FF3F;
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+#description-accueil {
+    font-size: 16px;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.actions-accueil {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.disponibilite {
+    color: #00C896;
+    font-size: 14px;
+    border-left: 3px solid #00C896;
+    padding-left: 12px;
+}
+
+
+/* ==================== 5. NUMEROS DES SECTIONS ==================== */
+
+.numero {
+    color: #00C896;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+
+/* ==================== 6. A PROPOS ==================== */
+
+.apropos-contenu {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.biographie p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.parcours {
+    background-color: #1E2933;
+    border: 1px solid #34434D;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.parcours h3 {
+    color: #00C896;
+    margin-bottom: 20px;
+}
+
+.formation {
+    border-left: 3px solid #00C896;
+    padding-left: 18px;
+}
+
+.formation p {
+    margin-bottom: 10px;
+}
+
+.etablissement {
+    font-size: 20px;
+    color: #F4F7F6;
+    font-weight: bold;
+}
+
+#statut-formation {
+    color: #D4FF3F;
+    font-size: 14px;
+}
+
+
+/* Chiffres clés */
+
+.chiffres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.chiffre {
+    flex: 1 1 130px;
+    text-align: center;
+    background-color: #1E2933;
+    border: 1px solid #34434D;
+    border-radius: 12px;
+    padding: 25px 10px;
+}
+
+.valeur {
+    color: #00C896;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.chiffre p {
+    font-size: 14px;
+}
+
+.chiffre .valeur {
+    font-size: 42px;
+}
+
+
+/* ==================== 7. COMPETENCES ==================== */
+
+#description-competences {
+    margin-bottom: 30px;
+}
+
+.liste-competences {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.competence {
+    background-color: #1E2933;
+    border: 1px solid #34434D;
+    border-radius: 14px;
+    width: calc(50% - 6px);
+    min-width: 0;
+    padding: 20px 12px;
+    text-align: center;
+}
+
+.competence:hover {
+    border-color: #00C896;
+}
+
+.icone-competence {
+    display: block;
+    width: 60px;
+    height: 60px;
+    padding: 8px;
+    object-fit: contain;
+    background-color: #F4F7F6;
+    border-radius: 12px;
+    margin: 0 auto 20px;
+}
+
+.competence h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.competence p {
+    font-size: 13px;
+}
+
+
+/* ==================== 8. PROJETS ==================== */
+
+#description-projets {
+    margin-bottom: 25px;
+}
+
+
+/* Boutons de filtrage */
+
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filtres button {
+    background-color: #1E2933;
+    color: #F4F7F6;
+    border: 1px solid #34434D;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-size: 14px;
+}
+
+.filtres button:hover {
+    border-color: #00C896;
+    color: #00C896;
+}
+
+.filtres button.active {
+    background-color: #00C896;
+    color: #101820;
+}
+
+
+/* Organisation des projets */
+
+.liste-projets {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.projets-secondaires {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.projet {
+    background-color: #1E2933;
+    border: 1px solid #34434D;
+    border-radius: 16px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.projet:hover {
+    border-color: #00C896;
+}
+
+
+/* Images des projets */
+
+.image-projet {
+    background-color: #142F30;
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.image-projet img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.image-projet p {
+    font-size: 70px;
+    color: #00C896;
+    font-weight: bold;
+}
+
+
+/* Contenu des projets */
+
+.contenu-projet {
+    padding: 25px;
+}
+
+.categorie-projet {
+    color: #00C896;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.contenu-projet h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.contenu-projet p {
+    margin-bottom: 15px;
+}
+
+.technologies-projet {
+    color: #D4FF3F;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.projet.masque {
+    display: none;
+}
+
+
+/* ==================== 9. CONTACT ==================== */
+
+.contact-contenu {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.coordonnees {
+    background-color: #1E2933;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #34434D;
+    min-width: 0;
+}
+
+.coordonnees h3 {
+    color: #00C896;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.coordonnees p {
+    margin-bottom: 10px;
+}
+
+.coordonnees a {
+    color: #F4F7F6;
+    overflow-wrap: break-word;
+}
+
+.coordonnees a:hover {
+    color: #D4FF3F;
+}
+
+
+/* Formulaire de contact */
+
+#formulaire-contact {
+    background-color: #1E2933;
+    border: 1px solid #34434D;
+    padding: 25px;
+    border-radius: 14px;
+    min-width: 0;
+}
+
+.champ {
+    margin-bottom: 20px;
+}
+
+.champ label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.champ input,
+.champ textarea {
+    width: 100%;
+    background-color: #101820;
+    color: #F4F7F6;
+    border: 1px solid #34434D;
+    border-radius: 7px;
+    padding: 13px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.champ input:focus,
+.champ textarea:focus {
+    border-color: #00C896;
+    outline: 1px solid #00C896;
+}
+
+.champ textarea {
+    resize: vertical;
+}
+
+#btn-envoyer {
+    background-color: #D4FF3F;
+    color: #101820;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#btn-envoyer:hover {
+    background-color: #00C896;
+}
+
+#message-formulaire {
+    margin-top: 15px;
+    color: #00C896;
+    font-size: 14px;
+}
+
+#message-formulaire.erreur {
+    color: #FF9999;
+}
+
+
+/* ==================== 10. PIED DE PAGE ==================== */
+
+footer {
+    background-color: #0B1117;
+    padding: 35px 20px;
+}
+
+.footer-contenu {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+}
+
+.footer-contenu p {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.footer-liens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-liens a {
+    color: #AAB8C2;
+    font-size: 14px;
+}
+
+.footer-liens a:hover {
+    color: #00C896;
+}
+
+
+/* ==================== 11. ACCESSIBILITE ==================== */
+
+a:focus,
+button:focus {
+    outline: 2px solid #00C896;
+    outline-offset: 3px;
+}
+
+
+/* ==================================================
+   12. TABLETTES - A PARTIR DE 768 PX
+   ================================================== */
+
+@media screen and (min-width: 768px) {
+
+    main {
+        padding: 0 35px;
+    }
+
+    section {
+        padding: 80px 0;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+
+    nav {
+        padding: 20px 35px;
+    }
+
+    .navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation a {
+        padding: 8px 12px;
+    }
+
+    #accueil {
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .carte-profil {
+        width: 42%;
+    }
+
+    .accueil-texte {
+        width: 58%;
+    }
+
+    .photo-profil img {
+        height: 280px;
+    }
+
+    .accueil-texte h1 {
+        font-size: 52px;
+    }
+
+    #titre-professionnel {
+        font-size: 24px;
+    }
+
+    .actions-accueil {
+        align-items: flex-start;
+    }
+
+    .apropos-contenu {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .biographie {
+        flex: 3;
+    }
+
+    .parcours {
+        flex: 2;
+    }
+
+    .liste-competences {
+        gap: 18px;
+    }
+
+    .competence {
+        width: calc((100% - 36px) / 3);
+        padding: 25px 18px;
+    }
+
+    .projets-secondaires {
+        flex-direction: row;
+    }
+
+    .projets-secondaires .projet {
+        flex: 1;
+    }
+
+    .contact-contenu {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .coordonnees {
+        flex: 1;
+    }
+
+    #formulaire-contact {
+        flex: 1;
+    }
+
+    .footer-contenu {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+    }
+
+}
+
+
+/* ==================================================
+   13. ORDINATEURS - A PARTIR DE 1024 PX
+   ================================================== */
+
+@media screen and (min-width: 1024px) {
+
+    main {
+        padding: 0 50px;
+    }
+
+    section {
+        padding: 95px 0;
+    }
+
+    nav {
+        flex-wrap: nowrap;
+        gap: 25px;
+        padding: 22px 50px;
+    }
+
+    #btn-menu {
+        display: none;
+    }
+
+    .navigation,
+    .navigation.fermee {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        width: auto;
+    }
+
+    .navigation a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    #accueil {
+        gap: 60px;
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .carte-profil {
+        width: 340px;
+        flex-shrink: 0;
+        padding: 25px;
+    }
+
+    .photo-profil img {
+        height: 350px;
+    }
+
+    .accueil-texte {
+        flex: 1;
+        width: auto;
+    }
+
+    .accueil-texte h1 {
+        font-size: 72px;
+        letter-spacing: -4px;
+    }
+
+    #titre-professionnel {
+        font-size: 28px;
+    }
+
+    #accroche {
+        font-size: 22px;
+    }
+
+    #description-accueil {
+        font-size: 18px;
+    }
+
+    .actions-accueil {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    h2 {
+        font-size: 48px;
+    }
+
+    .apropos-contenu {
+        gap: 50px;
+    }
+
+    .biographie p {
+        font-size: 18px;
+    }
+
+    .parcours {
+        padding: 35px;
+    }
+
+    .chiffres {
+        gap: 20px;
+    }
+
+    .chiffre {
+        padding: 35px 20px;
+    }
+
+    .chiffre .valeur {
+        font-size: 56px;
+    }
+
+    .liste-competences {
+        gap: 20px;
+    }
+
+    .competence {
+        width: calc((100% - 60px) / 4);
+        padding: 30px 20px;
+    }
+
+    .icone-competence {
+        width: 70px;
+        height: 70px;
+    }
+
+    .competence h3 {
+        font-size: 20px;
+    }
+
+    .competence p {
+        font-size: 14px;
+    }
+
+    .liste-projets {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .projet-principal {
+        flex: 1;
+    }
+
+    .projet-principal .image-projet {
+        min-height: 400px;
+    }
+
+    .projets-secondaires {
+        flex: 1;
+        flex-direction: column;
+    }
+
+    .projets-secondaires .image-projet {
+        min-height: 200px;
+    }
+
+    .contact-contenu {
+        gap: 40px;
+    }
+
+    .coordonnees {
+        flex: 2;
+        padding: 35px;
+    }
+
+    #formulaire-contact {
+        flex: 3;
+        padding: 35px;
+    }
+
+}
+
+
+/* ==================================================
+   14. GRANDS ECRANS - A PARTIR DE 1440 PX
+   ================================================== */
+
+@media screen and (min-width: 1440px) {
+
+    .accueil-texte h1 {
+        font-size: 88px;
+    }
+
+    .carte-profil {
+        width: 380px;
+    }
+
+    #accueil {
+        gap: 80px;
+    }
+
+    .photo-profil img {
+        height: 390px;
+    }
+}
+
+/* ==================== DETAILS DES PROJETS ==================== */
+
+#projets .liste-projets {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#projets .projet {
+    width: 100%;
+}
+
+.technologies-projet {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.technologies-projet span {
+    border: 1px solid #34434D;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: #D4FF3F;
+    font-size: 12px;
+}
+
+.details-projet {
+    border-top: 1px solid #34434D;
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.details-projet.masque {
+    display: none;
+}
+
+.btn-details {
+    background-color: transparent;
+    color: #00C896;
+    border: 1px solid #00C896;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.btn-details:hover {
+    background-color: #00C896;
+    color: #101820;
+}
+
+/* Tablettes */
+
+@media screen and (min-width: 768px) {
+
+    #projets .liste-projets {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    #projets .projet {
+        width: calc(50% - 10px);
+    }
+
+}
+
+/* Ordinateurs */
+
+@media screen and (min-width: 1024px) {
+
+    #projets .projet {
+        width: calc((100% - 40px) / 3);
+    }
+
+}
+
+/* Bouton du CV */
+
+#btn-cv {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+}
