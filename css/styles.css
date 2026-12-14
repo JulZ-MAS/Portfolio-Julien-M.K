@@ -1201,3 +1201,10 @@ button:focus {
     width: 100%;
     margin-top: 12px;
 }
+
+.lien-github {
+    color: #101820;
+    font-size: 12px;
+    font-weight: bold;
+    width: 65px;
+}
